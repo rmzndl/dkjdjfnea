@@ -1,0 +1,109 @@
+.main-text,.main-text p{
+    padding-left:0;
+    text-align:center
+
+}
+.main-text{
+    position:absolute;
+    top:0;
+    width:100%;
+    color:#fff;
+    padding-top: 250px;
+}
+.main-text p{
+    font-family:DNFForgedBlade!important
+}
+.main-text1:after{
+    
+}
+.main-text .main-text2:after{
+    content: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxzOE5bHkTmfoS7YW9PHgTIfBxyLifwIIsbEUo7d0l_PJSqYwG2W2PYZnoSvIF4nMwDN_3HwIzNTG25VkBGSAnm1YzuKvN2dBKwTc-JNpajKJd-moDzEAnv5euBRaQ9eiKmleOD_hpKOZ2Z_M2zP661sj8WALMSitKZk8AaGlDsZeYC92kLq7KUA-1lRg/s16000/%ED%8F%AC%EA%B7%B8%EB%A1%9C%EA%B3%A03.webp);
+    font-size: 51px;
+    text-shadow: #C38B61 1px 1px, #000 0px 0px, #000 1px 1px, #000 2px 2px, #000 3px 3px, #C38B61 4px 4px, #000 5px 5px;
+    color: #FAECC5;
+}
+
+
+.main-date {
+margin-top:0px;
+}
+
+.main-date span{
+
+    font-size:38px;
+    color:#fff;
+
+    word-break:keep-all;
+    word-wrap:break-word;
+
+   font-weight:bold;
+filter: drop-shadow(1px 1px 1px #000);
+
+}
+
+
+.section-promotion{
+    top:0;
+}
+.section-promotion .section-promotion__list{
+    height:700px!important
+}
+
+.section-promotion .section-promotion__list li{
+ top:-100px;
+}
+
+.main-text .main-text2:after {
+    filter: brightness(1) contrast(1.5) grayscale(0.1) hue-rotate(353deg);
+}
+
+
+@media screen and (max-width:1024px){
+.main-text,.main-text p{
+left: -20px;
+}
+    .main-text{
+        padding-top:0px !important;
+    }
+.main-text1 {
+
+}
+	.main-text1:after{
+	font-size:20px;	
+}
+    .main-text .main-text2:after {
+    font-size: 50px;
+    left: 200px;
+    position: absolute;
+    zoom: 40%;
+}
+
+.main-date {
+padding-top:120px
+}
+	.main-date span{
+font-size:15px;
+}
+    .section-promotion .section-promotion__list{
+        height:215px!important
+    }
+.section-promotion .section-promotion__list li{
+top:0px;
+}
+    .section-promotion{
+       top: 0 !important;
+        padding-top: 90px !important;
+    }
+    #showsidebar1 img,#showsidebar2 img ,#showsidebar3 img{
+        height:100px!important
+    }
+	#showsidebar3{
+        bottom:36%!important
+    }
+    #showsidebar2{
+        bottom:22%!important
+    }
+    #showsidebar1{
+        bottom:8%!important
+    }
+}
